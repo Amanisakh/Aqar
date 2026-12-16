@@ -1,6 +1,7 @@
-streamlit>=1.50
-pandas
-numpy
-plotly
-scikit-learn
-matplotlib
+ streamlit>=1.49,<2
+plotly>=6.0,<7
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+matplotlib>=3.8,<4
+
